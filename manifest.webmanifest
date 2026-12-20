@@ -1,0 +1,35 @@
+{
+  "name": "JEn Saathi — Bhuri Bharaj",
+  "short_name": "JEn Saathi",
+  "description": "JEn Saathi — J.En. (O&M) Bhuri Bharaj: estimates, VR & TFR, SLD and letters (Sohan Lal Swami)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0E6B66",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
